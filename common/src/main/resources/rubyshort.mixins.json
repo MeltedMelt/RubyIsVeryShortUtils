@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "package": "ne.meltedmeltt.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "minVersion": "0.8",
+  "client": [
+    "bug_fix.client.MinecraftMixin",
+    "bug_fix.multiplayer.MultiPlayerGameModeMixin",
+    "bug_fix.packet.ClientPacketListenerMixin",
+    "entity.drowned.DrownedRendererMixin"
+  ],
+  "mixins": [
+    "item.ItemEntityMixin",
+    "player.PlayerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

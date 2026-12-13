@@ -1,0 +1,16 @@
+{
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2026-12-13 20:28:05 +0700"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:wooded_badlands": "2026-12-13 20:29:24 +0700",
+      "minecraft:bamboo_jungle": "2026-12-13 20:29:19 +0700"
+    },
+    "done": false
+  },
+  "DataVersion": 3955
+}
