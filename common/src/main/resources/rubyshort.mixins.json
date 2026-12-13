@@ -10,6 +10,9 @@
     "entity.drowned.DrownedRendererMixin"
   ],
   "mixins": [
+    "bug_fix.block.FenceBlockMixin",
+    "bug_fix.block.IronBarsBlockMixin",
+    "bug_fix.block.WallBlockMixin",
     "item.ItemEntityMixin",
     "player.PlayerMixin"
   ],
