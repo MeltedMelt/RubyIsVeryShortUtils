@@ -1,13 +1,15 @@
 {
   "required": true,
-  "package": "ne.meltedmeltt.mixin",
+  "package": "net.meltedmelt.mixin",
   "compatibilityLevel": "JAVA_21",
   "minVersion": "0.8",
   "client": [
     "bug_fix.client.MinecraftMixin",
     "bug_fix.multiplayer.MultiPlayerGameModeMixin",
     "bug_fix.packet.ClientPacketListenerMixin",
-    "entity.drowned.DrownedRendererMixin"
+    "entity.drowned.DrownedRendererMixin",
+    "gui.GuiMixin",
+    "gui.AbstractContainerScreenMixin"
   ],
   "mixins": [
     "bug_fix.block.FenceBlockMixin",

@@ -16,10 +16,10 @@
   "environment": "*",
   "entrypoints": {
     "main": [
-      "ne.meltedmeltt.fabric.RubyUtilsModFabric"
+      "net.meltedmelt.fabric.RubyUtilsModFabric"
     ],
     "client": [
-      "ne.meltedmeltt.fabric.client.ExampleModFabricClient"
+      "net.meltedmelt.fabric.client.ExampleModFabricClient"
     ]
   },
   "mixins": [
