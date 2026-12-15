@@ -8,8 +8,8 @@
     "bug_fix.multiplayer.MultiPlayerGameModeMixin",
     "bug_fix.packet.ClientPacketListenerMixin",
     "entity.drowned.DrownedRendererMixin",
-    "gui.GuiMixin",
-    "gui.AbstractContainerScreenMixin"
+    "gui.AbstractContainerScreenMixin",
+    "gui.GuiMixin"
   ],
   "mixins": [
     "bug_fix.block.FenceBlockMixin",
